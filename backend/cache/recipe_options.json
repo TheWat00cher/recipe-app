@@ -1,0 +1,55 @@
+{
+  "pizza_4": {
+    "data": {
+      "options": [
+        {
+          "id": 1,
+          "title": "Classic Margherita",
+          "description": "A timeless Italian favorite with fresh tomatoes and basil",
+          "difficulty": "Easy",
+          "prepTime": 20,
+          "cookTime": 25,
+          "cuisine": "Italian",
+          "highlights": [
+            "Fresh mozzarella",
+            "San Marzano tomatoes",
+            "Basil leaves"
+          ]
+        },
+        {
+          "id": 2,
+          "title": "Gourmet Prosciutto and Arugula",
+          "description": "A sophisticated combination of salty prosciutto and peppery arugula",
+          "difficulty": "Medium",
+          "prepTime": 25,
+          "cookTime": 35,
+          "cuisine": "Italian",
+          "highlights": [
+            "Thinly sliced prosciutto",
+            "Fresh arugula",
+            "Balsamic glaze"
+          ]
+        },
+        {
+          "id": 3,
+          "title": "Quick and Easy Margherita Extravaganza",
+          "description": "A speedy twist on the classic margherita with a flavorful sauce",
+          "difficulty": "Easy",
+          "prepTime": 10,
+          "cookTime": 15,
+          "cuisine": "Italian",
+          "highlights": [
+            "Homemade tomato sauce",
+            "Shredded mozzarella cheese",
+            "Fresh basil leaves"
+          ]
+        }
+      ],
+      "provider": "Ollama"
+    },
+    "dishName": "Pizza",
+    "servings": 4,
+    "timestamp": 1770640216579,
+    "cachedAt": "2026-02-09T12:30:16.579Z"
+  }
+}
